@@ -1,0 +1,51 @@
+#EXTM3U
+#EXTINF:-1 tvg-chno="1" tvg-name="Demo Animação SD" tvg-logo="https://mgdesenvolvedor01.github.io/demo/img/demo-animacao.png" group-title="Infantil",Demo Animação SD
+https://mgdesenvolvedor01.github.io/demo/canais/demo-animacao-sd/canal.m3u8
+#EXTINF:-1 tvg-chno="1" tvg-name="Demo Animação HD" tvg-logo="https://mgdesenvolvedor01.github.io/demo/img/demo-animacao.png" group-title="Infantil",Demo Animação HD
+https://mgdesenvolvedor01.github.io/demo/canais/demo-animacao-hd/canal.m3u8
+#EXTINF:-1 tvg-chno="2" tvg-name="Demo Bichos SD" tvg-logo="https://mgdesenvolvedor01.github.io/demo/img/demo-bichos.png" group-title="Infantil",Demo Bichos SD
+https://mgdesenvolvedor01.github.io/demo/canais/demo-bichos-sd/canal.m3u8
+#EXTINF:-1 tvg-chno="2" tvg-name="Demo Bichos HD" tvg-logo="https://mgdesenvolvedor01.github.io/demo/img/demo-bichos.png" group-title="Infantil",Demo Bichos HD
+https://mgdesenvolvedor01.github.io/demo/canais/demo-bichos-hd/canal.m3u8
+#EXTINF:-1 tvg-chno="3" tvg-name="Demo Cinema SD" tvg-logo="https://mgdesenvolvedor01.github.io/demo/img/demo-cinema.png" group-title="Filmes",Demo Cinema SD
+https://mgdesenvolvedor01.github.io/demo/canais/demo-cinema-sd/canal.m3u8
+#EXTINF:-1 tvg-chno="3" tvg-name="Demo Cinema HD" tvg-logo="https://mgdesenvolvedor01.github.io/demo/img/demo-cinema.png" group-title="Filmes",Demo Cinema HD
+https://mgdesenvolvedor01.github.io/demo/canais/demo-cinema-hd/canal.m3u8
+#EXTINF:-1 tvg-chno="4" tvg-name="Demo Aventura SD" tvg-logo="https://mgdesenvolvedor01.github.io/demo/img/demo-aventura.png" group-title="Filmes",Demo Aventura SD
+https://mgdesenvolvedor01.github.io/demo/canais/demo-aventura-sd/canal.m3u8
+#EXTINF:-1 tvg-chno="4" tvg-name="Demo Aventura HD" tvg-logo="https://mgdesenvolvedor01.github.io/demo/img/demo-aventura.png" group-title="Filmes",Demo Aventura HD
+https://mgdesenvolvedor01.github.io/demo/canais/demo-aventura-hd/canal.m3u8
+#EXTINF:-1 tvg-chno="5" tvg-name="Demo Humor SD" tvg-logo="https://mgdesenvolvedor01.github.io/demo/img/demo-humor.png" group-title="Variedades",Demo Humor SD
+https://mgdesenvolvedor01.github.io/demo/canais/demo-humor-sd/canal.m3u8
+#EXTINF:-1 tvg-chno="5" tvg-name="Demo Humor HD" tvg-logo="https://mgdesenvolvedor01.github.io/demo/img/demo-humor.png" group-title="Variedades",Demo Humor HD
+https://mgdesenvolvedor01.github.io/demo/canais/demo-humor-hd/canal.m3u8
+#EXTINF:-1 tvg-chno="6" tvg-name="Demo Arte SD" tvg-logo="https://mgdesenvolvedor01.github.io/demo/img/demo-arte.png" group-title="Variedades",Demo Arte SD
+https://mgdesenvolvedor01.github.io/demo/canais/demo-arte-sd/canal.m3u8
+#EXTINF:-1 tvg-chno="6" tvg-name="Demo Arte HD" tvg-logo="https://mgdesenvolvedor01.github.io/demo/img/demo-arte.png" group-title="Variedades",Demo Arte HD
+https://mgdesenvolvedor01.github.io/demo/canais/demo-arte-hd/canal.m3u8
+#EXTINF:-1 tvg-name="Spring" tvg-logo="https://mgdesenvolvedor01.github.io/demo/img/spring.jpg" group-title="Aventura",Spring
+https://mgdesenvolvedor01.github.io/demo/filmes/spring.mp4
+#EXTINF:-1 tvg-name="Big Buck Bunny" tvg-logo="https://mgdesenvolvedor01.github.io/demo/img/big-buck-bunny.jpg" group-title="Animação",Big Buck Bunny
+https://mgdesenvolvedor01.github.io/demo/filmes/big-buck-bunny.mp4
+#EXTINF:-1 tvg-name="Wing It!" tvg-logo="https://mgdesenvolvedor01.github.io/demo/img/wing-it.jpg" group-title="Comédia",Wing It!
+https://mgdesenvolvedor01.github.io/demo/filmes/wing-it.mp4
+#EXTINF:-1 tvg-name="Sintel" tvg-logo="https://mgdesenvolvedor01.github.io/demo/img/sintel.jpg" group-title="Aventura",Sintel
+https://mgdesenvolvedor01.github.io/demo/filmes/sintel.mp4
+#EXTINF:-1 tvg-name="Charge" tvg-logo="https://mgdesenvolvedor01.github.io/demo/img/charge.jpg" group-title="Ficção",Charge
+https://mgdesenvolvedor01.github.io/demo/filmes/charge.mp4
+#EXTINF:-1 tvg-name="Coffee Run" tvg-logo="https://mgdesenvolvedor01.github.io/demo/img/coffee-run.jpg" group-title="Comédia",Coffee Run
+https://mgdesenvolvedor01.github.io/demo/filmes/coffee-run.mp4
+#EXTINF:-1 tvg-name="Tears of Steel" tvg-logo="https://mgdesenvolvedor01.github.io/demo/img/tears-of-steel.jpg" group-title="Ficção",Tears of Steel
+https://mgdesenvolvedor01.github.io/demo/filmes/tears-of-steel.mp4
+#EXTINF:-1 tvg-name="Hero" tvg-logo="https://mgdesenvolvedor01.github.io/demo/img/hero.jpg" group-title="Aventura",Hero
+https://mgdesenvolvedor01.github.io/demo/filmes/hero.mp4
+#EXTINF:-1 tvg-name="Glass Half" tvg-logo="https://mgdesenvolvedor01.github.io/demo/img/glass-half.jpg" group-title="Comédia",Glass Half
+https://mgdesenvolvedor01.github.io/demo/filmes/glass-half.mp4
+#EXTINF:-1 tvg-name="Elephants Dream" tvg-logo="https://mgdesenvolvedor01.github.io/demo/img/elephants-dream.jpg" group-title="Animação",Elephants Dream
+https://mgdesenvolvedor01.github.io/demo/filmes/elephants-dream.mp4
+#EXTINF:-1 tvg-name="Caminandes S01E01 - Llama Drama" tvg-logo="https://mgdesenvolvedor01.github.io/demo/img/caminandes.jpg" group-title="Animação",Caminandes S01E01 - Llama Drama
+https://mgdesenvolvedor01.github.io/demo/series/caminandes-s01e01.mp4
+#EXTINF:-1 tvg-name="Caminandes S01E02 - Gran Dillama" tvg-logo="https://mgdesenvolvedor01.github.io/demo/img/caminandes-2.jpg" group-title="Animação",Caminandes S01E02 - Gran Dillama
+https://mgdesenvolvedor01.github.io/demo/series/caminandes-s01e02.mp4
+#EXTINF:-1 tvg-name="Caminandes S01E03 - Llamigos" tvg-logo="https://mgdesenvolvedor01.github.io/demo/img/caminandes-3.jpg" group-title="Animação",Caminandes S01E03 - Llamigos
+https://mgdesenvolvedor01.github.io/demo/series/caminandes-s01e03.mp4
